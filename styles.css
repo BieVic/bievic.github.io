@@ -1,0 +1,18 @@
+/* Slightly larger, airier body text for long-form posts. */
+main.content {
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+/* Smooth TOC jumps. Quarto's hashchange handler re-scrolls by the navbar height
+   after the browser's native jump (visible as a twitch) unless scroll-behavior
+   is smooth; scroll-padding-top makes the browser leave room for the navbar. */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 70px;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
